@@ -39,6 +39,9 @@ def validate_catalog(reference, catalog):
             raise LocaleError('invalid_key:' + key)
         if not isinstance(value, str) or not value.strip():
             raise LocaleError('empty_or_invalid_translation:' + key)
+        if key == 'installer.fail_note' and not re.search(
+                r'(?<![\w./-])docs/guides/windows-installation\.md(?![\w/-]|\.\w)', value):
+            raise LocaleError('installer_guide_path_missing:' + key)
         if set(PARAMETERS.findall(original)) != set(PARAMETERS.findall(value)):
             raise LocaleError('parameter_mismatch:' + key)
         if re.search(r'[{}]', PARAMETERS.sub('', value)):

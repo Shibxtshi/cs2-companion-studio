@@ -196,7 +196,7 @@
   "installer.enable_bomb_timer": "Включить расчетный обратный отсчет бомбы?",
   "installer.error": "Ошибка: {message}.",
   "installer.existing_env": "Обнаружен существующий .env: ваши учетные данные сохранены.",
-  "installer.fail_note": "Не удаляйте вручную существующую конфигурацию. См. документы/руководства/windows-installation.md.",
+  "installer.fail_note": "Не удаляйте вручную существующую конфигурацию. См. docs/guides/windows-installation.md.",
   "installer.failstage": "ОШИБКА НА ЭТАПЕ",
   "installer.gsi_absent": "Файл GSI уже отсутствует. CCS перестанет его отслеживать.",
   "installer.gsi_backup": "Резервная копия предыдущего файла GSI сохранена.",

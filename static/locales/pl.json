@@ -196,7 +196,7 @@
   "installer.enable_bomb_timer": "Włączyć szacowane odliczanie bomb?",
   "installer.error": "Błąd: {message}",
   "installer.existing_env": "Znaleziono istniejący .env: Twoje dane uwierzytelniające zostały zachowane.",
-  "installer.fail_note": "Nie usuwaj ręcznie istniejącej konfiguracji. Zobacz dokumentacja/guides/windows-installation.md.",
+  "installer.fail_note": "Nie usuwaj ręcznie istniejącej konfiguracji. Zobacz docs/guides/windows-installation.md.",
   "installer.failstage": "BŁĄD NA ETAPIE",
   "installer.gsi_absent": "Plik GSI jest już nieobecny. CCS przestanie go śledzić.",
   "installer.gsi_backup": "Utworzono kopię zapasową poprzedniego pliku GSI.",
